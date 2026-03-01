@@ -56,7 +56,7 @@ export default function TabsLayout() {
           backgroundColor: colors.tabBar,
           borderTopColor: colors.border,
           borderTopWidth: 1,
-          height: 70,
+          height: 82,
         },
       }}
     >
@@ -85,9 +85,9 @@ export default function TabsLayout() {
           tabBarIcon: ({ focused }) => (
             <View
               style={{
-                width: 44,
-                height: 44,
-                borderRadius: 22,
+                width: 50,
+                height: 50,
+                borderRadius: 25,
                 alignItems: "center",
                 justifyContent: "center",
                 backgroundColor: focused ? colors.primary : colors.muted,
